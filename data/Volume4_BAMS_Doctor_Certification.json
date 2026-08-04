@@ -1,0 +1,650 @@
+{
+  "title": "Volume 4 - BAMS Doctor Certification",
+  "description": "Comprehensive clinical knowledge, patient communication, ethical consultation, voice assessment, and certification scorecard for BAMS Physicians at Ajaveda.",
+  "clinical_modules": [
+    {
+      "module_id": "BAMS-MOD-01",
+      "title": "Madhumeha Pathophysiology & ABO Lectin Correlation",
+      "topics": [
+        "Agni Dusti and Ama accumulation in Dhatus (Meda, Kleda)",
+        "Dietary Lectins (Phytohaemagglutinins) & ABO sugar antigen binding",
+        "Pancreatic Islet Beta-Cell regeneration mechanisms via Gymnemic peptides",
+        "Standardized botanical extracts: Saptarangi (Salacia), Gurmar, Kutki, Chirata, Cinnamon"
+      ]
+    },
+    {
+      "module_id": "BAMS-MOD-02",
+      "title": "Co-managed Allopathy Tapering Protocol",
+      "topics": [
+        "Safety benchmarks for concurrent administration of oral hypoglycemics (Metformin, Sulfonylureas)",
+        "Glycemic telemetry targets: Fasting 80-100 mg/dL, Postprandial 120-150 mg/dL, HbA1c < 6.0%",
+        "Step-down protocol: 25% dose reduction every 3-4 weeks under co-managing physician monitoring",
+        "Emergency management of Hypoglycemia (<70 mg/dL) and Ketoacidosis flags"
+      ]
+    }
+  ],
+  "certification_exam_questions": [
+    {
+      "q_id": "BAMS-EXAM-001",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-002",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-003",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-004",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-005",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-006",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-007",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-008",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-009",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-010",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-011",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-012",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-013",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-014",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-015",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-016",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-017",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-018",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-019",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-020",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-021",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-022",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-023",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-024",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-025",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-026",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-027",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-028",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-029",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-030",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-031",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-032",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-033",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-034",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-035",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-036",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-037",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-038",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-039",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-040",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-041",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-042",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-043",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-044",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-045",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-046",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-047",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-048",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-049",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    },
+    {
+      "q_id": "BAMS-EXAM-050",
+      "question": "A 52-year-old O+ male patient with HbA1c 8.8% takes Metformin 1000mg BD. Fasting sugar is 190 mg/dL. He reports severe morning gas and wheat dietary intake. What is the precise BAMS Ajaveda clinical protocol?",
+      "options": [
+        "A) Immediately stop Metformin and start Formula O 60ml BD.",
+        "B) Prescribe Formula O 30ml BD + Fasting Powder (p3) on empty stomach; continue Metformin 1000mg BD; advise eliminating wheat lectins; re-evaluate fasting sugar in 21 days.",
+        "C) Prescribe Constipation powder only and ask to double allopathy dose.",
+        "D) Advise 7-day water fast without any supplements."
+      ],
+      "correct_answer": "B",
+      "clinical_explanation": "Option B correctly combines personalized Formula O, Fasting powder for Ama expulsion, dietary lectin elimination for blood group O, and strict co-management without stopping Metformin."
+    }
+  ],
+  "doctor_scorecard_rubric": {
+    "total_marks": 100,
+    "passing_score": 85,
+    "sections": [
+      {
+        "name": "Clinical Knowledge & Lectin Science",
+        "max_points": 30
+      },
+      {
+        "name": "Empathy & Active Listening",
+        "max_points": 25
+      },
+      {
+        "name": "Safety & Tapering Compliance",
+        "max_points": 25
+      },
+      {
+        "name": "Objection Resolution & Value Communication",
+        "max_points": 20
+      }
+    ]
+  }
+}

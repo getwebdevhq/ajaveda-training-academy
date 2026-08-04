@@ -1,0 +1,14 @@
+{
+  "name": "ajaveda-training-academy",
+  "version": "2.0.0",
+  "description": "Ajaveda AI Sales & Clinical Training Academy Web Document & Interactive Deck",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve .",
+    "build-data": "node scripts/build_web_data.js",
+    "validate": "node scripts/validate_academy.js"
+  },
+  "keywords": ["ajaveda", "training-academy", "ayush", "clinical-training", "sales-playbook"],
+  "author": "Ajaveda AI Engineering Team",
+  "license": "MIT"
+}

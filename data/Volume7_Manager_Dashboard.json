@@ -1,0 +1,44 @@
+{
+  "title": "Volume 7 - Manager Dashboard & Performance KPI System",
+  "kpi_metrics": [
+    {
+      "metric": "Consultation Conversion Rate",
+      "target": "28%",
+      "description": "Percentage of leads enrolled into 90-Day or Starter Stacks."
+    },
+    {
+      "metric": "Sample Kit Trial Conversion",
+      "target": "45%",
+      "description": "Percentage of hesitating leads converted to ₹300 trial sample kits."
+    },
+    {
+      "metric": "Safety & Compliance Score",
+      "target": "98%",
+      "description": "Adherence to co-management tapering and zero instant stopping warnings."
+    },
+    {
+      "metric": "Voice AI Quality Score (CSAT)",
+      "target": "4.7 / 5.0",
+      "description": "Patient satisfaction rating on Vapi/Retell AI tele-consultations."
+    }
+  ],
+  "daily_scorecard_template": {
+    "doctor_id": "BAMS-001",
+    "date": "2026-08-04",
+    "calls_handled": 25,
+    "successful_enrollments": 8,
+    "sample_kits_sold": 10,
+    "compliance_flags": 0,
+    "overall_rating": "A+"
+  },
+  "coaching_playbook": [
+    {
+      "trigger": "Conversion rate falls below 20%",
+      "action": "Review Volume 3 Objection Handling Playbook on Price and Family decision."
+    },
+    {
+      "trigger": "Compliance score below 95%",
+      "action": "Mandatory retake of Volume 4 BAMS Safety & Co-management module."
+    }
+  ]
+}

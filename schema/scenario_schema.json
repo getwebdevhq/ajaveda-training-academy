@@ -1,0 +1,81 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AjavedaScenarioRecord",
+  "type": "object",
+  "properties": {
+    "scenario_id": { "type": "string", "example": "DIA-001" },
+    "volume": { "type": "string", "example": "Volume 1 - Diabetes Consultation Masterbook" },
+    "category": { "type": "string", "example": "Patient Scenarios" },
+    "difficulty": { "type": "string", "enum": ["Beginner", "Intermediate", "Advanced", "Expert"] },
+    "patient_persona": {
+      "type": "object",
+      "properties": {
+        "age": { "type": "integer" },
+        "gender": { "type": "string" },
+        "blood_group": { "type": "string", "enum": ["A+", "A-", "B+", "B-", "O+", "O-", "AB+", "AB-"] },
+        "condition": { "type": "string" },
+        "hba1c": { "type": "string" },
+        "fasting_sugar": { "type": "string" },
+        "medications": { "type": "string" },
+        "duration_years": { "type": "number" },
+        "lifestyle_notes": { "type": "string" }
+      },
+      "required": ["age", "gender", "blood_group", "condition", "medications"]
+    },
+    "patient_opening": { "type": "string" },
+    "expected_questions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "ideal_consultation_flow": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "step": { "type": "integer" },
+          "phase": { "type": "string" },
+          "doctor_or_agent_action": { "type": "string" },
+          "dialogue": { "type": "string" },
+          "clinical_rationale": { "type": "string" }
+        },
+        "required": ["step", "phase", "dialogue"]
+      }
+    },
+    "recommended_regimen": {
+      "type": "object",
+      "properties": {
+        "stack_name": { "type": "string" },
+        "products": { "type": "array", "items": { "type": "string" } },
+        "duration": { "type": "string" },
+        "monthly_price_inr": { "type": "integer" },
+        "dosage_instructions": { "type": "string" }
+      }
+    },
+    "compliance_note": { "type": "string" },
+    "ai_scoring_rubric": {
+      "type": "object",
+      "properties": {
+        "clinical_accuracy_weight": { "type": "number" },
+        "empathy_and_rapport_weight": { "type": "number" },
+        "compliance_adherence_weight": { "type": "number" },
+        "objection_handling_weight": { "type": "number" },
+        "closing_efficiency_weight": { "type": "number" }
+      }
+    },
+    "coaching_feedback_triggers": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "required": [
+    "scenario_id",
+    "volume",
+    "category",
+    "difficulty",
+    "patient_persona",
+    "patient_opening",
+    "expected_questions",
+    "ideal_consultation_flow",
+    "compliance_note"
+  ]
+}

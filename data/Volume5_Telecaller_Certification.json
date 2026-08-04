@@ -1,0 +1,66 @@
+{
+  "title": "Volume 5 - Telecaller Certification",
+  "teleconsultation_steps": [
+    {
+      "step": 1,
+      "name": "Rapport & Warm Opening",
+      "goal": "Establish trust in the first 10 seconds using patient name and blood group context."
+    },
+    {
+      "step": 2,
+      "name": "Discovery & Biomarker Diagnosis",
+      "goal": "Ask probing questions about blood group, fasting sugar, current tablets, and digestive symptoms."
+    },
+    {
+      "step": 3,
+      "name": "Personalized Solution Presentation",
+      "goal": "Present AJAZYL blood-group custom formula and explain how dietary lectin clearing restores sugar levels."
+    },
+    {
+      "step": 4,
+      "name": "Objection Handling",
+      "goal": "Address price, trust, or family objections using the Objection Handling Playbook."
+    },
+    {
+      "step": 5,
+      "name": "Closing & WhatsApp Onboarding",
+      "goal": "Lock in 90-Day Transformation Stack or offer ₹300 Sample Kit trial."
+    }
+  ],
+  "whatsapp_script_library": [
+    {
+      "scenario": "Post-Call Assessment Follow-up",
+      "template": "Namaste {{PatientName}} ji! 🙏\n\nThank you for speaking with Ajaveda Health. Based on your blood group *{{BloodGroup}}* and fasting sugar (*{{FastingSugar}} mg/dL*), our BAMS clinical team has generated your personalized Diabetes Reversal Blueprint.\n\n📘 *Recommended Formula*: AJAVEDA Formula {{BloodGroupLetter}}\n🌿 *Safety*: 100% AYUSH Certified & ICP-MS Heavy-Metal Free.\n\n👇 Click to view your custom blueprint and try our 2-day Sample Kit for ₹300:\nhttps://ajaveda.health/recommendation"
+    },
+    {
+      "scenario": "Sample Kit Onboarding Script",
+      "template": "Namaste {{PatientName}} ji! Your AJAVEDA Diabetes Sample Kit has been dispatched! 📦\n\n*How to use your 2-Day Kit*:\n1️⃣ Take 30ml Liquid 60 mins after Lunch & Dinner.\n2️⃣ Soak 1 Fasting Sachet in 30ml water overnight; drink empty stomach in morning.\n3️⃣ Do NOT stop your current sugar tablets.\n\nOur BAMS doctor will call you on Day 2 to review your results!"
+    }
+  ],
+  "telecaller_scorecard_rubric": {
+    "total_marks": 100,
+    "passing_score": 80,
+    "criteria": [
+      {
+        "name": "Greeting & Rapport",
+        "max": 15
+      },
+      {
+        "name": "Discovery & Needs Analysis",
+        "max": 25
+      },
+      {
+        "name": "Product Knowledge & AJAZYL pitch",
+        "max": 25
+      },
+      {
+        "name": "Objection Handling",
+        "max": 20
+      },
+      {
+        "name": "Closing & WhatsApp Next Steps",
+        "max": 15
+      }
+    ]
+  }
+}
